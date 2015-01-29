@@ -1,9 +1,9 @@
 ## Diagnosis: 
-Users should work project basis not module basis. 
-While in scoping modules consultant should know what project they are working on.
-IS scoping module should work in 1 selected project shouldn't show every company or project. 
-CP scoping module should work in 1 selected project shouldn't show every company or project. 
-KPI calculation module should work in 1 selected project shouldn't show every company or project. 
+Users should work project basis not module basis.    
+While in scoping modules consultant should know what project they are working on.   
+IS scoping module should work in 1 selected project shouldn't show every company or project.    
+CP scoping module should work in 1 selected project shouldn't show every company or project.    
+KPI calculation module should work in 1 selected project shouldn't show every company or project.    
 
 ## Solution:
 We will create a new simple page that users choose a **project** to work on then directed to CP scoping, KPI calculation, IS scoping pages and Cost-Benefit Analysis pages. So users only work on projects they choose in first place and only see the companies and data about this project. We think this will solve the issues causing confusion.
