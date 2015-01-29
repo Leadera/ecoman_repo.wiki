@@ -1,6 +1,9 @@
-# ECOMAN Project Issues:
-**1- Companies are related to one project. When connecting, one company should be integrated within one project. One project is located in one country or industrial areas, but they can be several projects on the same area.  ** 
+## ECOMAN Project Issues:
+
+1- Companies are related to one project. When connecting, one company should be integrated within one project. One project is located in one country or industrial areas, but they can be several projects on the same area.  
+    
 We have created a wiki page for it to show you our decision to solve this problem.  Please check it and share your thoughts. I think this will solve the problem really well.
+    
 2- Does ECOMAN users have a project information and interface (to manage, create and delete projects) and how will users be determined to include a project, create a project or close a project by country?    
 We will add a new field to projects for country and zone information. Users can already create and edit projects in project pages. 
 3- Does ECOMAN project have an infrastructure to manage users roles, rights and accessibility to resources?     
