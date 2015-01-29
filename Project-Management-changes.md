@@ -5,7 +5,7 @@ Users should work project basis not module basis.
 
 While in scoping modules consultant should know what project they are working on.
 
-(GMASSARD) I would write it the other way around: modules are assessible on a project basis. You can enter a module once you have entered one project. Then all modules only display the list of companies invited in this project.
+(GMASSARD) I would write it the other way around: modules are assessible on a project basis. You can enter a module once you have entered one project. Then all modules only display the list of companies invited in this project. The access to the project information’s and management should be restricted. Their should be assigned administrators of one project (consultant level), such as there is for linkedin project group/page or a private facebook group/page. Those administrators should have the possibility to add members and companies, and assign their level of access to the project information and management (eg. in a Facebook photo album, you can choose who is allowed to view the album, and who is allowed to add pictures).
 
 IS scoping module should work in 1 selected project and shouldn't show every company or project.    
 CP scoping module should work in 1 selected project and shouldn't show every company or project.    
