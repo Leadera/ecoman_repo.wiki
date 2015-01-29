@@ -1,5 +1,6 @@
 ## Diagnosis: 
 Users should work project basis not module basis.
+
 At first, when logging on the platform, a user (consultant) should select an existing project or create a new one. Then he can invite companies to join his project. Company can then register and enter data only in relation with a specific project. Then all funcionalities access is restricted to this specific project (GMASSARD)
 
 While in scoping modules consultant should know what project they are working on.   
