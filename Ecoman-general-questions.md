@@ -4,11 +4,11 @@
     
 We have created a wiki page for it to show you our decision to solve this problem.  Please check it and share your thoughts. I think this will solve the problem really well.
     
-2- Does ECOMAN users have a project information and interface (to manage, create and delete projects) and how will users be determined to include a project, create a project or close a project by country?       
+**2- Does ECOMAN users have a project information and interface (to manage, create and delete projects) and how will users be determined to include a project, create a project or close a project by country?       **
 
 We will add a new field to projects for country and zone information. Users can already create and edit projects in project pages. 
      
-3- Does ECOMAN project have an infrastructure to manage users roles, rights and accessibility to resources?  
+**3- Does ECOMAN project have an infrastructure to manage users roles, rights and accessibility to resources?  **
           
 For now we are making changes in database directly in user role changes. This feature belongs to admin pages and should be finished after all declared modules has been finished. If we try to start admin pages before version 1.0 it will cause us to change lots of things if we have a problem in not completed modules. Also standard modules are in testing phases right now. We are making changes on them every week and it can cause admin pages to also change. That why admin pages should start after version 1.0 to save time and development costs. 
      
@@ -16,20 +16,22 @@ We have also control for rights and accessibility on CP scoping, dataset managem
      
 Answer by  Zeynel : This issue is not only in software interface issue, This infrastructure should be added to ECOMAN as soon as possible  in my opinion. Some how I dont think only tree type users and without roles, and permissions information on users rights. So this is the simplest form of premature control on many issues and not feasible at least lets say from software development approach.So I will open an issue on wiki on this topic and  if we dont even implement this issue for now, we have to think about this issue amd make at least a proof concept  and a library coding for this issue has to start somehow.
       
-4- Does any user inreaction with ecoman software being logged to gain control on users and their processes on software?      
+**4- Does any user inreaction with ecoman software being logged to gain control on users and their processes on software?      **
       
 User logging database tables are already created but we are not logging anything right now since it has the same reasons why we are not coding admin pages right now. There were lots of jobs in cp scoping, is scoping, cba, ecotracking, reporting and portal modules. If we try to implement a logging functions in every module we have coded. It can cause us to recode all of the logging functions when we made a change in main modules. I think we should focus on the main module to work perfectly and start logging, language supporting and admin pages after that. Cross-module implementation can cause lots of problem when main modules are changing everyweek.
       
 Answer by  Zeynel : There can be lots of work to do but I think we should think about detailed logging activities for IS, CP and other v1.0 modules too. So I will open wiki issue and  neccessity work load and what has to be done and when questions has to be determined together with our  logging strategies.
       
-5- Does system delete or updates all projects, companies or flow information forever or taking any back up about deleted or updated information for further use ( for reports, detailed progress ecoman issues by years, or to revert any wrong delete or update process vs)   
+**5- Does system delete or updates all projects, companies or flow information forever or taking any back up about deleted or updated information for further use ( for reports, detailed progress ecoman issues by years, or to revert any wrong delete or update process vs)   **
       
 We are backing and logging every code changes. But we aren’t backing up databases since it has meaningless test value in it. It can cause our database to turn to a junk before we begin to real case studies. So we don’t back up data right now but we will change it in version 1.1 to backup database regularly and change delete functions to make passive function so users and consultants can delete anything just they can make it passive.  
     
 Answer by  Zeynel : I think Guillame does not mentioning database backups, he tries to mention any data in the system is being deletede permanently. Because in the system users can use old data, old projects, old IS, cp scenario maybe. So I will open wiki issue, these have to be worked on from now on , I think (maybe not full implementation but strategies, proof of conceptts)   
+
+Answer bt Tuna : Yes i was talking about it. I was mentioning any data while i was talking about database. Our database is now full of test values and permanent deletion of these values is not a problem.
       
-6- Does Ecoman project will have any Administration pages on software?    
-   
+**6- Does Ecoman project will have any Administration pages on software?    **
+  
 Please look at third question answer.
   
 
