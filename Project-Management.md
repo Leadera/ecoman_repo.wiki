@@ -1,5 +1,0 @@
-
-Diagnosis:
-
-
-Solution:
