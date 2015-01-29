@@ -1,6 +1,6 @@
 ## ECOMAN Project Issues:
 
-1- Companies are related to one project. When connecting, one company should be integrated within one project. One project is located in one country or industrial areas, but they can be several projects on the same area.  
+**1- Companies are related to one project. When connecting, one company should be integrated within one project. One project is located in one country or industrial areas, but they can be several projects on the same area. ** 
     
 We have created a wiki page for it to show you our decision to solve this problem.  Please check it and share your thoughts. I think this will solve the problem really well.
     
