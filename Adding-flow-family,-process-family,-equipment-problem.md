@@ -13,4 +13,4 @@ We plan to add these ın separate admin pages: Is this OK: Or a consultant needs
 
 ###  Equipment
 
-We will add this solution to our work plan, so bascally first samples of admin pages wiil be ready until mid february 2015. possible delays may occur if something urgent interfere development process
+We will add this solution to our work plan, so basically first samples of admin pages wiil be ready until mid February 2015. possible delays may occuour if something urgent interfere development process
